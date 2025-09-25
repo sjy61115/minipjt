@@ -1,0 +1,2 @@
+# minipjt
+aws minipjt
